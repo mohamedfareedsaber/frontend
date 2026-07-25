@@ -1,56 +1,60 @@
-# Welcome to your Expo app 👋
+# تأميني — تطبيق منتفعي التأمين الصحي الشامل
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+نسخة عرض **Android-first** مبنية بـ **Expo SDK 57 + Expo Router + NativeWind** لتقديم تصور احترافي لتطبيق **تأميني** بهوية حديثة، خط عربي مخصص، أيقونات موحّدة وحركات تفاعلية.
 
-## Get started
+## المزايا المنفذة
 
-1. Install dependencies
+- تسجيل دخول عربي والتحقق من رقم الانتفاع والرقم القومي.
+- بطاقة انتفاع رقمية وQR تجريبي.
+- الرئيسية وملخص التغطية والمواعيد والطلبات.
+- وحدتي الصحية وطبيب الأسرة ورحلة الإحالة.
+- طلباتي وإحالاتي ونسبة الإنجاز وتوزيع التكلفة.
+- الاشتراكات والمستحقات وسجل السداد والإيصالات.
+- اشتراكي والتغطية والملف العائلي وأفراد الأسرة.
+- حزمة الخدمات الطبية والشبكة الطبية ومقدمو الخدمة.
+- الشكاوى والإشعارات والدعم.
+- الخصوصية والأمان وإخفاء البيانات الحساسة.
+- Skeleton Loading وحالة المزامنة وآخر نسخة محفوظة.
+- App Icon وAdaptive Icon وSplash Screen.
+- خط Alexandria بأربعة أوزان محلية داخل `assets/fonts`.
+- Lucide Icons وGradients وMicro-interactions باستخدام Reanimated.
 
-   ```bash
-   npm install
-   ```
+## بيانات الدخول التجريبية
 
-2. Start the app
+- رقم الانتفاع: `UHIA-PS-20485931`
+- الرقم القومي: `29801011234567`
 
-   ```bash
-   npx expo start
-   ```
+يوجد زر داخل شاشة الدخول لتعبئة البيانات تلقائيًا.
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## التشغيل على Android
 
 ```bash
-npm run reset-project
+npm install
+npx expo start --clear
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+ثم اضغط `a` لتشغيل Android Emulator، أو افتح المشروع من Expo Go.
 
-### Other setup steps
+## بناء APK للعرض
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+```bash
+npm install -g eas-cli
+eas login
+eas build --platform android --profile preview
+```
 
-## Learn more
+## مراجعة المشروع
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npm run typecheck
+npm run format:check
+npm run doctor
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## الملفات التوضيحية
 
-## Join the community
+- `BUSINESS_SCOPE.md`: نطاق العمل وقواعد الـBackend المطلوبة.
+- `BRAND_GUIDE.md`: ألوان وقواعد الهوية الرقمية.
+- `QUALITY_CHECKLIST.md`: قائمة تغطية الصفحات والمزايا.
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+> جميع البيانات داخل المشروع Mock Data لأغراض العرض فقط، ولا يوجد اتصال ببيانات الهيئة الفعلية.

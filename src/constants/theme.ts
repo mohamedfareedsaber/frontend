@@ -1,65 +1,49 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
+export const colors = {
+  primary: '#1687A7',
+  primaryDark: '#123A56',
+  primaryDeep: '#08283D',
+  primarySoft: '#E9F7FA',
+  secondary: '#53C3C8',
+  background: '#F5F8F8',
+  surface: '#FFFFFF',
+  surfaceMuted: '#F0F5F6',
+  text: '#112F43',
+  muted: '#657C88',
+  border: '#DCE7E9',
+  success: '#138467',
+  successSoft: '#E8F7F1',
+  warning: '#B7791F',
+  warningSoft: '#FFF7E8',
+  danger: '#B64050',
+  dangerSoft: '#FDEEF0',
+};
 
-import '@/global.css';
+export const cardShadow = {
+  shadowColor: '#08283D',
+  shadowOffset: { width: 0, height: 12 },
+  shadowOpacity: 0.07,
+  shadowRadius: 24,
+  elevation: 4,
+};
 
-import { Platform } from 'react-native';
+export const rtlText = {
+  textAlign: 'right' as const,
+  writingDirection: 'rtl' as const,
+};
 
-export const Colors = {
-  light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
-  },
-  dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
-  },
-} as const;
+export const rtlTextCenter = {
+  textAlign: 'center' as const,
+  writingDirection: 'rtl' as const,
+};
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
+export const fontMedium = {
+  fontFamily: 'Alexandria_500Medium',
+};
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: 'var(--font-display)',
-    serif: 'var(--font-serif)',
-    rounded: 'var(--font-rounded)',
-    mono: 'var(--font-mono)',
-  },
-});
+export const fontSemiBold = {
+  fontFamily: 'Alexandria_600SemiBold',
+};
 
-export const Spacing = {
-  half: 2,
-  one: 4,
-  two: 8,
-  three: 16,
-  four: 24,
-  five: 32,
-  six: 64,
-} as const;
-
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+export const fontBold = {
+  fontFamily: 'Alexandria_700Bold',
+};
